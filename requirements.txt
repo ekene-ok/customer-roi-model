@@ -1,0 +1,8 @@
+numpy
+pandas
+pyyaml
+duckdb
+matplotlib
+altair
+streamlit>=1.40
+pytest

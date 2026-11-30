@@ -1,0 +1,12 @@
+# Every assumption behind the value model, with a low, likely and high case.
+# "Low" is what a sceptical finance reviewer would accept. Sources are planning assumptions for the
+# fictional company Fieldnote; a real team would replace them with customer interviews and product data.
+admin_minutes_saved_per_job:   {low: 4,    likely: 7,    high: 10,  why: "Booking, rescheduling and dispatching by hand versus in the app"}
+admin_hourly_cost:             {low: 25,   likely: 32,   high: 40,  why: "Office manager or owner time, loaded cost per hour"}
+no_show_reduction_with_reminders: {low: 0.25, likely: 0.40, high: 0.55, why: "Share of no-shows avoided when automatic text reminders are on"}
+baseline_no_show_rate:         {low: 0.04, likely: 0.06, high: 0.08, why: "Share of booked jobs where nobody is home"}
+margin_on_recovered_job:       {low: 0.25, likely: 0.35, high: 0.45, why: "Profit on a job that would otherwise be lost"}
+days_faster_payment:           {low: 4,    likely: 8,    high: 12,  why: "Earlier payment when invoices go out the same day with a pay link"}
+cost_of_cash_per_year:         {low: 0.06, likely: 0.09, high: 0.12, why: "Cost of a business line of credit"}
+bad_debt_reduction:            {low: 0.002, likely: 0.004, high: 0.006, why: "Share of invoiced revenue no longer written off"}
+online_booking_extra_jobs:     {low: 0.00, likely: 0.03, high: 0.06, why: "Extra jobs from online booking, as a share of jobs; zero in the low case because it is the hardest to prove"}

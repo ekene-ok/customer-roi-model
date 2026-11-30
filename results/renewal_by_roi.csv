@@ -1,0 +1,5 @@
+roi_band,accounts,renewal_rate
+Under 1x,47,0.447
+1x to 3x,437,0.696
+3x to 10x,868,0.85
+10x or more,148,0.926

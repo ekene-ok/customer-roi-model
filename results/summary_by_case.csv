@@ -1,0 +1,4 @@
+case,median_yearly_value,median_roi,share_under_1x
+low,2000.0,1.6,0.253
+likely,5160.0,4.2,0.031
+high,10070.0,8.0,0.008
