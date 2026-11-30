@@ -2,7 +2,7 @@
 
 **In one line:** the typical customer gets back about 4 times what they pay, and customers who get back less than 3 times are the ones who leave.
 
-**[Try the live app](https://ekene-customer-roi.streamlit.app/)**: enter how a customer uses the product and get their yearly value, what would raise it, and a summary to send them.
+**[Try the live app](https://customer-roi-model.streamlit.app/)**: enter how a customer uses the product and get their yearly value, what would raise it, and a summary to send them.
 
 Customer success teams are asked to "show the value" at renewal, but few can put a dollar figure on it. For Fieldnote, a fictional scheduling app for trades like plumbers, I turned each customer's usage into yearly savings, in a cautious, likely and optimistic case. Then I checked 1,500 made-up customers: does value predict who renews?
 
