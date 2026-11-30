@@ -20,6 +20,7 @@ def main():
     labels = [f"{band}\n{n:,} customers" for band, n in zip(r.roi_band, r.accounts)]
     b.vbar(ax, labels, list(r.renewal_rate), {0, 1}, lambda v: f"{v:.0%}", COLOR, ymax=1.0)
     b.credit(fig, "made-up Fieldnote data, 1,500 customers")
+    b.note(ax, 0.5, 1.0, f"these {r.accounts.iloc[0] + r.accounts.iloc[1]:,} customers are {(r.accounts.iloc[0] + r.accounts.iloc[1]) / r.accounts.sum():.0%} of the base", ha="center")
     b.save(fig, IMG / "01_renewal_by_value.png")
 
     s = pd.read_csv(RES / "value_by_source.csv")

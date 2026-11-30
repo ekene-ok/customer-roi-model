@@ -13,11 +13,17 @@ Customer success teams are asked to "show the value" at renewal, but few can put
 - **Two features carry a third of all value, yet about half of customers never turn them on:** text reminders (fewer no-shows) and pay links on invoices (faster payment)
 - **Some small teams are on a plan that's too big.** 138 of them get back only 1.5 times their price, and 64% renew (80% overall)
 
-![Customers who get back less than 3x what they pay renew far less often](images/01_renewal_by_value.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/01_renewal_by_value_dark.png">
+  <img alt="Customers who get back less than 3x what they pay renew far less often" src="images/01_renewal_by_value.png">
+</picture>
 
 **How to read it:** customers are grouped by value as a multiple of their price. The green bars are the groups most at risk.
 
-![Reminders and pay links add a third of all value](images/02_value_by_source.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/02_value_by_source_dark.png">
+  <img alt="Reminders and pay links add a third of all value" src="images/02_value_by_source.png">
+</picture>
 
 ## What I'd do
 
