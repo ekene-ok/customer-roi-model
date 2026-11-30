@@ -8,6 +8,8 @@ import pandas as pd
 import altair as alt
 import streamlit as st
 
+import site_shell
+
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 sys.path.insert(0, str(Path(__file__).resolve().parent / "src"))
 from model.value_model import yearly_value, SOURCES, A
@@ -46,8 +48,7 @@ p, li {{ color: {INK}; font-size: 1.02rem; line-height: 1.55; }}
 .fig .l {{ color: {MUTED}; font-size: 0.9rem; max-width: 22ch; line-height: 1.35; }}
 .note {{ color: {MUTED}; font-size: 0.9rem; }}
 .letter {{ background: #f4f6f5; border-radius: 6px; padding: 1rem 1.2rem; line-height: 1.6; color: {INK}; }}
-.foot {{ border-top: 1px solid {RULE}; margin-top: 3rem; padding-top: 1rem; color: {MUTED}; font-size: 0.92rem; }}
-.foot a {{ color: {INK}; }}
+{site_shell.css(INK, MUTED, RULE)}
 </style>""", unsafe_allow_html=True)
 
 for k, v in PRESETS["5-person HVAC team"].items():
@@ -61,6 +62,7 @@ def use_preset():
             st.session_state[k] = v
 
 
+st.markdown(site_shell.masthead(), unsafe_allow_html=True)
 st.title("What is Fieldnote worth to this customer?")
 st.markdown("<p class='sub'>Enter how a customer uses Fieldnote to see what it's worth to them each year, how that "
             "compares with what they pay, and what would raise it. Built for customer success calls.</p>",
@@ -148,6 +150,5 @@ with st.expander(f"The assumptions behind the {case_label.lower()} case"):
     t = pd.DataFrame([{"Assumption": k.replace("_", " ").capitalize(), "Value": v[case], "Why": v["why"]} for k, v in A.items()])
     st.dataframe(t, hide_index=True, width="stretch")
 
-st.markdown("""<div class='foot'>Made by Ekene Okafor. Read the <a href="https://github.com/ekene-ok/customer-roi-model">full analysis and code on GitHub</a>,
-or <a href="https://linkedin.com/in/cnokafor">connect on LinkedIn</a>.<br>Fieldnote is a fictional company and every figure here is made up.</div>""",
-            unsafe_allow_html=True)
+st.markdown(site_shell.footer("customer-roi-model", "full analysis and code on GitHub",
+                               "Fieldnote is a fictional company and every figure here is made up."), unsafe_allow_html=True)
